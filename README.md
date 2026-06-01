@@ -31,7 +31,7 @@ A modern, feature-rich desktop application for downloading videos from YouTube a
 
 1. **Clone or download** this repository:
    ```bash
-   git clone https://github.com/yourusername/novafetch-video-downloader.git
+   git clone https://github.com/usmanattock/novafetch-downloader.git
    cd novafetch-video-downloader
    ```
 
